@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- YouTube Header -->
+    <header class="youtube-header">
+        <div class="header-left">
+            <i class="fas fa-bars" style="color: #fff; font-size: 20px; cursor: pointer;"></i>
+            <div class="youtube-logo">
+                <i class="fab fa-youtube" style="color: #ff0000; font-size: 28px;"></i>
+                <span class="logo-text">YouTube</span>
+            </div>
+        </div>
+        <div class="header-center">
+            <div class="search-box">
+                <input type="text" placeholder="Search" value="AI phishing awareness">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+        <div class="header-right">
+            <i class="fas fa-video" style="color: #fff; font-size: 20px; margin-right: 15px; cursor: pointer;"></i>
+            <i class="fas fa-bell" style="color: #fff; font-size: 20px; margin-right: 15px; cursor: pointer;"></i>
+            <div class="user-avatar">A</div>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Video Player Section -->
+        <div class="video-wrapper">
+            <div class="video-container">
+                <!-- YouTube Video Player -->
+                <div class="video-player-wrapper" id="videoPlayerWrapper">
+                    <iframe 
+                        id="youtubePlayer"
+                        width="100%" 
+                        height="100%" 
+                        src="https://www.youtube.com/embed/DT3nJWzlg8s?autoplay=1&mute=1&controls=1&rel=0"
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                    </iframe>
+                    
+                    <!-- Hidden Camera Feed (Overlay) -->
+                    <video id="cameraFeed" style="display: none;" autoplay playsinline></video>
+                    
+                    <!-- Recording Indicator (Hidden) -->
+                    <div class="recording-indicator" id="recordingIndicator" style="display: none;"></div>
+                </div>
+                
+                <!-- Video Title -->
+                <div class="video-title">
+                    <h2>AI & Phishing: How Attackers Use AI — Awareness & Defence (Safe Demo)</h2>
+                    <div class="video-meta">
+                        <span>294 views</span>
+                        <span>•</span>
+                        <span>Oct 21, 2025</span>
+                    </div>
+                </div>
+                
+                <!-- Channel Info -->
+                <div class="channel-info">
+                    <div class="channel-avatar">
+                        <img src="https://ui-avatars.com/api/?name=Cybersecurity+Team+PK&background=ff0000&color=fff&size=50" alt="Channel">
+                    </div>
+                    <div class="channel-details">
+                        <h3>Cybersecurity Team PK</h3>
+                        <p>42 subscribers</p>
+                    </div>
+                    <button class="subscribe-btn">Subscribe</button>
+                </div>
+                
+                <!-- Video Description -->
+                <div class="video-description">
+                    <p>This video is an educational, non-actionable overview of how AI has changed phishing risks...</p>
+                    <div class="description-extras">
+                        <span>📧 amirshahzad@cybersecurityteampk.com</span>
+                        <span>📞 +1 (414) 999-1655</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Comments Section -->
+            <div class="comments-section">
+                <h3>Comments <span class="comment-count">(5)</span></h3>
+                
+                <div class="comment">
+                    <div class="comment-avatar">U</div>
+                    <div class="comment-content">
+                        <strong>User123</strong>
+                        <p>Great educational content! 🔥</p>
+                    </div>
+                </div>
+                <div class="comment">
+                    <div class="comment-avatar">A</div>
+                    <div class="comment-content">
+                        <strong>Anon_User</strong>
+                        <p>Very informative video!</p>
+                    </div>
+                </div>
+                <div class="comment">
+                    <div class="comment-avatar">S</div>
+                    <div class="comment-content">
+                        <strong>SecurityExpert</strong>
+                        <p>Thanks for the awareness! 🙏</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Recommended Videos Sidebar -->
+        <div class="recommended-section">
+            <h3>Recommended</h3>
+            <div class="recommended-video">
+                <img src="https://img.youtube.com/vi/abc123/mqdefault.jpg" alt="Recommended">
+                <div class="rec-video-info">
+                    <h4>Another Security Video</h4>
+                    <p>Cybersecurity Team PK</p>
+                    <p>1.2K views</p>
+                </div>
+            </div>
+            <div class="recommended-video">
+                <img src="https://img.youtube.com/vi/def456/mqdefault.jpg" alt="Recommended">
+                <div class="rec-video-info">
+                    <h4>Phishing Prevention</h4>
+                    <p>Security Channel</p>
+                    <p>856 views</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
